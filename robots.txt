@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prep4cert.kalmarium.com/sitemap.xml
