@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prep 4 Cert: Microsoft Exam Practice Questions - AZ-900, AZ-104</title>
-<meta name="description" content="Prep 4 Cert is an Android app with original practice questions for 47 Microsoft certification exams, including AZ-900, AZ-104, SC-900 and PL-300. Not an exam dump.">
+<title>Prep 4 Cert: Microsoft Exam Practice Questions, AZ-900</title>
+<meta name="description" content="Original practice questions for 47 Microsoft exams including AZ-900, SC-900 and PL-300, with explanations and a study-next pointer. Not an exam dump. Android.">
 <link rel="canonical" href="https://prep4cert.kalmarium.com/">
 <meta name="theme-color" content="#0f1a1c">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Prep 4 Cert">
-<meta property="og:title" content="Prep 4 Cert: Microsoft Exam Practice Questions">
-<meta property="og:description" content="47 Microsoft exams with original practice questions that teach, a free 15-question preview per exam, and free job interview practice. Made by a Microsoft Certified Trainer.">
+<meta property="og:title" content="Prep 4 Cert: Microsoft Exam Practice Questions, AZ-900">
+<meta property="og:description" content="Original practice questions for 47 Microsoft exams including AZ-900, SC-900 and PL-300, with explanations and a study-next pointer. Not an exam dump. Android.">
 <meta property="og:url" content="https://prep4cert.kalmarium.com/">
 <meta property="og:image" content="https://prep4cert.kalmarium.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Prep 4 Cert, Microsoft exam practice questions, not an exam dump">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Prep 4 Cert: Microsoft Exam Practice Questions">
-<meta name="twitter:description" content="Original practice questions for 47 Microsoft certification exams, with answers that teach. Android app.">
+<meta name="twitter:title" content="Prep 4 Cert: Microsoft Exam Practice Questions, AZ-900">
+<meta name="twitter:description" content="Original practice questions for 47 Microsoft exams including AZ-900, SC-900 and PL-300, with explanations and a study-next pointer. Not an exam dump. Android.">
 <meta name="twitter:image" content="https://prep4cert.kalmarium.com/img/og.jpg">
 <meta name="google-play-app" content="app-id=com.kalmarium.prep4cert">
 <link rel="icon" href="img/icon.png">
@@ -26,36 +27,175 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Prep 4 Cert: Exam Practice",
-  "alternateName": "Prep 4 Cert - Microsoft exam practice questions",
-  "url": "https://prep4cert.kalmarium.com/",
-  "image": "https://prep4cert.kalmarium.com/img/og.jpg",
-  "screenshot": [
-    "https://prep4cert.kalmarium.com/img/app-home.webp",
-    "https://prep4cert.kalmarium.com/img/app-library.webp",
-    "https://prep4cert.kalmarium.com/img/app-answer.webp"
-  ],
-  "description": "Original practice questions for 47 Microsoft certification exams, with short and long answers and study-next pointers, plus free job interview practice.",
-  "operatingSystem": "Android 8.0+",
-  "applicationCategory": "EducationalApplication",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock"},
-  "author": {"@type": "Organization", "name": "Kalmarium Services BV", "email": "kalmariumservices@gmail.com"},
-  "publisher": {"@type": "Organization", "name": "Kalmarium Services BV"}
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Is Prep 4 Cert an exam dump?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every question is written fresh from the official skills outline of the exam. Nothing is copied from a real exam, and you will not see these exact questions on exam day. The goal is to learn the subject, not to memorize answers."}},
-    {"@type": "Question", "name": "Is Prep 4 Cert free?", "acceptedAnswer": {"@type": "Answer", "text": "The app is free to install. Every exam has a free preview of 15 questions, and the job interview practice is free. Unlocking a full question bank is a one-time purchase with no subscription. The free version shows a small banner ad, and any purchase removes it."}},
-    {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-up, and your answers, saved questions and progress stay on your device."}},
-    {"@type": "Question", "name": "Who writes the questions?", "acceptedAnswer": {"@type": "Answer", "text": "The questions are drafted with AI assistance, checked against Microsoft's official documentation and reviewed by the author, a Microsoft Certified Trainer with 25 years in technology."}},
-    {"@type": "Question", "name": "Which devices are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones, foldables and tablets running Android 8.0 or newer, with side-by-side layouts on large screens."}}
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://prep4cert.kalmarium.com/#app",
+      "name": "Prep 4 Cert: Exam Practice",
+      "alternateName": "Prep 4 Cert - Microsoft exam practice questions",
+      "url": "https://prep4cert.kalmarium.com/",
+      "image": "https://prep4cert.kalmarium.com/img/og.jpg",
+      "screenshot": [
+        "https://prep4cert.kalmarium.com/img/app-home.webp",
+        "https://prep4cert.kalmarium.com/img/app-library.webp",
+        "https://prep4cert.kalmarium.com/img/app-answer.webp"
+      ],
+      "description": "Original practice questions for 47 Microsoft certification exams, with short and long answers and study-next pointers, plus free job interview practice.",
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "EducationalApplication",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://apps.kalmarium.com/#org"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prep4cert.kalmarium.com/#website",
+      "name": "Prep 4 Cert",
+      "url": "https://prep4cert.kalmarium.com/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://apps.kalmarium.com/#org"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Microsoft exam practice question pages",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AZ-900 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/az-900/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SC-900 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/sc-900/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PL-300 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/pl-300/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "DP-900 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/dp-900/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "AI-103 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/ai-103/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "SC-200 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/sc-200/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "AZ-305 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/az-305/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "GH-900 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/gh-900/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "GH-300 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/gh-300/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "AB-731 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/ab-731/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "AB-900 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/ab-900/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "SC-401 practice questions",
+          "url": "https://prep4cert.kalmarium.com/exams/sc-401/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Prep 4 Cert an exam dump?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every question is written fresh from the official skills outline of the exam. Nothing is copied from a real exam, and you will not see these exact questions on exam day. The goal is to learn the subject, not to memorize answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these the questions on the real exam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and no honest practice product can promise that. Prep 4 Cert questions cover the same skills Microsoft publishes for each exam, written to teach the topic. Use them together with Microsoft Learn and Microsoft's own free practice assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Microsoft exams are covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "47 exams today, including AZ-900, SC-900, SC-200, PL-300, DP-900, AI-103 and GH-900, from fundamentals to expert level. New exams arrive in the app automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is free to install. Every exam has a free preview of 15 questions, and the job interview practice is free. A full question bank is a one-time purchase with no subscription. The free version shows a small banner ad; any purchase removes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the questions written and checked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are drafted with AI assistance, checked against Microsoft's official documentation and reviewed by the author, a Microsoft Certified Trainer with 25 years in technology."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when I get an answer wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You see a short and a long explanation, including why the tempting wrong options are wrong, and a \"Study next\" pointer to the exact topic and the official Microsoft Learn page. One tap repeats the questions you missed."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -74,6 +214,7 @@
   h1 { font-size:clamp(1.9rem,6vw,3rem); line-height:1.15; margin:14px 0 12px; }
   h1 span { color:var(--accent); }
   h2 { font-size:1.5rem; line-height:1.25; margin:44px 0 14px; }
+  h3 { font-size:1.05rem; margin:18px 0 4px; color:var(--accent); }
   .lead { font-size:1.12rem; max-width:620px; }
   .cta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin:20px 0 6px; }
   .cta img { height:64px; width:auto; }
@@ -102,9 +243,9 @@
   <div>
     <div class="brand"><img src="img/icon.png" width="44" height="44" alt="Prep 4 Cert app icon"> Prep 4 Cert</div>
     <h1>Prep 4 Cert: <span>Microsoft exam practice questions</span></h1>
-    <p class="lead">Practice for 47 Microsoft certification exams with original questions, clear explanations and a pointer to what to study next. Every exam has a free preview of 15 questions. Not an exam dump.</p>
+    <p class="lead">Practice for 47 Microsoft certification exams, including AZ-900, SC-900, PL-300 and more, with original questions, clear explanations and a pointer to what to study next. Every exam has a free preview of 15 questions. Not an exam dump.</p>
     <div class="cta">
-      <a aria-label="Get it on Google Play: Prep 4 Cert Microsoft exam practice" href="https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero"><img alt="Get it on Google Play" width="646" height="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"></a>
+      <a aria-label="Get it on Google Play: Prep 4 Cert Microsoft exam practice" href="https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero"><img alt="Get it on Google Play" width="646" height="250" src="img/google-play-badge.png"></a>
     </div>
     <p class="note">Free to install. Android 8.0 or newer. No account, no subscription.</p>
   </div>
@@ -133,15 +274,21 @@
   </div>
 
   <h2>Microsoft exams covered</h2>
-  <ul class="list">
-    <li><strong>Azure:</strong> AZ-900, AZ-104, AZ-305, AZ-400, AZ-700, AZ-140, AZ-802</li>
-    <li><strong>AI:</strong> AI-103, AI-200, AI-300, AB-100, AB-620, AB-730, AB-731, AB-900</li>
-    <li><strong>Security:</strong> SC-900, SC-200, SC-300, SC-401, SC-100</li>
-    <li><strong>Data and Power Platform:</strong> DP-900, DP-300, DP-420, DP-600, DP-700, DP-750, DP-800, PL-900, PL-300, AB-400, AB-410</li>
-    <li><strong>Dynamics 365:</strong> MB-230, MB-310, MB-330, MB-500, MB-800, MB-820, AB-210, AB-250</li>
-    <li><strong>Microsoft 365 and endpoints:</strong> MD-102, MS-700, MS-721</li>
-    <li><strong>GitHub:</strong> GH-900, GH-100, GH-200, GH-300, GH-500</li>
-  </ul>
+  <p>Codes with a link have their own page with five free sample questions, answers and explanations. See <a href="/exams/">all exams by code</a> and <a href="/not-an-exam-dump.html">how the questions are written</a>.</p>
+  <h3>Azure</h3>
+  <p><a href="/exams/az-900/">AZ-900</a>, AZ-104, <a href="/exams/az-305/">AZ-305</a>, AZ-400, AZ-700, AZ-140, AZ-802</p>
+  <h3>AI</h3>
+  <p><a href="/exams/ai-103/">AI-103</a>, AI-200, AI-300, AB-100, AB-620, AB-730, <a href="/exams/ab-731/">AB-731</a>, <a href="/exams/ab-900/">AB-900</a></p>
+  <h3>Security</h3>
+  <p><a href="/exams/sc-900/">SC-900</a>, <a href="/exams/sc-200/">SC-200</a>, SC-300, <a href="/exams/sc-401/">SC-401</a>, SC-100</p>
+  <h3>Data and Power Platform</h3>
+  <p><a href="/exams/dp-900/">DP-900</a>, DP-300, DP-420, DP-600, DP-700, DP-750, DP-800, PL-900, <a href="/exams/pl-300/">PL-300</a>, AB-400, AB-410</p>
+  <h3>Dynamics 365</h3>
+  <p>MB-230, MB-310, MB-330, MB-500, MB-800, MB-820, AB-210, AB-250</p>
+  <h3>Microsoft 365 and endpoints</h3>
+  <p>MD-102, MS-700, MS-721</p>
+  <h3>GitHub</h3>
+  <p><a href="/exams/gh-900/">GH-900</a>, GH-100, GH-200, <a href="/exams/gh-300/">GH-300</a>, GH-500</p>
   <p>New exams arrive in the app automatically.</p>
 
   <h2>Pricing</h2>
@@ -157,13 +304,14 @@
 
   <h2>Questions</h2>
   <details><summary>Is Prep 4 Cert an exam dump?</summary><p>No. Every question is written fresh from the official skills outline of the exam. Nothing is copied from a real exam, and you will not see these exact questions on exam day. The goal is to learn the subject, not to memorize answers.</p></details>
-  <details><summary>Is Prep 4 Cert free?</summary><p>The app is free to install. Every exam has a free preview of 15 questions, and the job interview practice is free. Unlocking a full question bank is a one-time purchase with no subscription. The free version shows a small banner ad, and any purchase removes it.</p></details>
-  <details><summary>Do I need an account?</summary><p>No. There is no sign-up, and your answers, saved questions and progress stay on your device.</p></details>
-  <details><summary>Who writes the questions?</summary><p>The questions are drafted with AI assistance, checked against Microsoft's official documentation and reviewed by the author, a Microsoft Certified Trainer with 25 years in technology.</p></details>
-  <details><summary>Which devices are supported?</summary><p>Android phones, foldables and tablets running Android 8.0 or newer, with side-by-side layouts on large screens.</p></details>
+  <details><summary>Are these the questions on the real exam?</summary><p>No, and no honest practice product can promise that. Prep 4 Cert questions cover the same skills Microsoft publishes for each exam, written to teach the topic. Use them together with Microsoft Learn and Microsoft's own free practice assessment.</p></details>
+  <details><summary>Which Microsoft exams are covered?</summary><p>47 exams today, including AZ-900, SC-900, SC-200, PL-300, DP-900, AI-103 and GH-900, from fundamentals to expert level. New exams arrive in the app automatically.</p></details>
+  <details><summary>How much is free?</summary><p>The app is free to install. Every exam has a free preview of 15 questions, and the job interview practice is free. A full question bank is a one-time purchase with no subscription. The free version shows a small banner ad; any purchase removes it.</p></details>
+  <details><summary>How are the questions written and checked?</summary><p>They are drafted with AI assistance, checked against Microsoft's official documentation and reviewed by the author, a Microsoft Certified Trainer with 25 years in technology.</p></details>
+  <details><summary>What happens when I get an answer wrong?</summary><p>You see a short and a long explanation, including why the tempting wrong options are wrong, and a "Study next" pointer to the exact topic and the official Microsoft Learn page. One tap repeats the questions you missed.</p></details>
 
   <div class="cta">
-    <a aria-label="Get it on Google Play: Prep 4 Cert Microsoft exam practice" href="https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><img alt="Get it on Google Play" width="646" height="250" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"></a>
+    <a aria-label="Get it on Google Play: Prep 4 Cert Microsoft exam practice" href="https://play.google.com/store/apps/details?id=com.kalmarium.prep4cert&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter"><img alt="Get it on Google Play" width="646" height="250" src="img/google-play-badge.png" loading="lazy"></a>
   </div>
 </main>
 

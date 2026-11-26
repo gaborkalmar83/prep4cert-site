@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://prep4cert.kalmarium.com/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://prep4cert.kalmarium.com/privacy-policy.html</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/privacy-policy.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/az-900/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/sc-900/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/pl-300/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/dp-900/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/ai-103/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/sc-200/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/az-305/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/gh-900/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/gh-300/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/ab-731/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/ab-900/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/exams/sc-401/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prep4cert.kalmarium.com/not-an-exam-dump.html</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>
